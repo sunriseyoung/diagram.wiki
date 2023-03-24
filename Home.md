@@ -6,7 +6,13 @@ We would like to build a new service which is used to upsell membership or digit
 2. Extract the core business logic from the infrastructure code and ORM code.
 3. Strategy need to easy to read and easy to change.
 ## Design:
-Based on the "General" idea, we would like to use rule-engine to achieve this. while we investigated some open-source rule-engine projects, we found that all of them provide the basic rule execution function. That's why we need to develop a new rule-engine based on that according to our business.
+Based on the "General" idea, we would like to use rule-engine to achieve this. while we investigated some open-source rule-engine projects, we found that all of them provide the basic rule execution function. That's why we need to develop a new rule-engine based on that according to our business. We have several candidates for open-source rule-engine, famous Drools and simple EasyRule:
+#### Drools:
+* Pros: Rich feature, provide state and non-state feature and visual tools to create and monitor rules.
+* Cons: Too complex, long learning curve.
+#### EasyRule:
+* Pros: Simple, easy to learn, non-state feature which is enough for us, also non-state can improve high throughout.
+* Cons: Less feature, no visual tools to create rules
 ## Architecture:
 * Use regional configuration for rule lists and templates to support different business strategies.
 * When business strategies change, they only affect configuration
