@@ -1,7 +1,7 @@
 # Rule Engine Architecture Design
 
 ## General:
-We would like to build a new service which is used to upsell membership or digital product to users. This system need to have serveral advantage:
+We would like to build a new service which is used to upsell membership or digital product to users. This system need to have serveral advantages:
 1. Elastic strategy according to different product commercialization stages and different countries. 
 2. Extract the core business logic from the infrastructure code and ORM code.
 3. Strategy need to easy to read and easy to change.
